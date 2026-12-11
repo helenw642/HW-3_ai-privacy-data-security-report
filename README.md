@@ -19,7 +19,6 @@ AI systems provide powerful capabilities, but using cloud-based AI services can 
 - **Cloudflare AI Gateway:** AI API monitoring, caching, and cost management.
 
 ### Report Files
-- [Download the PDF report](./AI_Privacy_Data_Security_Cloud_API_Costs_Report_Combined.pdf)
 - [Download the Word report](./AI_Privacy_Data_Security_Cloud_API_Costs_Report_Combined.docx)
 
 ## Feedback and Review
